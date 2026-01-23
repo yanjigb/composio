@@ -175,7 +175,7 @@ ppft==1.7.6.9
 prompt_toolkit==3.0.48
 propcache==0.2.0
 proto-plus==1.25.0
-protobuf==4.25.5
+protobuf==7.34.0rc1
 ptyprocess==0.7.0
 pulsar-client==3.5.0
 pure_eval==0.2.3
