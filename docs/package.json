@@ -4,7 +4,7 @@
 		"generate": "npx @mintlify/scraping@latest openapi-file ./composio_openapi.json -o api-reference"
 	},
 	"dependencies": {
-		"axios": "^1.6.8",
+		"axios": "^1.15.0",
 		"mintlify": "^4.0.172"
 	}
 }
