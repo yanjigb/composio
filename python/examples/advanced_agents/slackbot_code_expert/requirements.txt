@@ -166,7 +166,7 @@ paramiko==3.5.0
 parso==0.8.4
 pathos==0.3.3
 pexpect==4.9.0
-pillow==10.4.0
+pillow==12.2.0
 pluggy==1.5.0
 portalocker==2.10.1
 posthog==3.7.0
