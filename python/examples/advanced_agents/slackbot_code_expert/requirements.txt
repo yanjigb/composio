@@ -120,7 +120,7 @@ langchain-google-genai==2.0.4
 langchain-openai==0.2.5
 langchain-text-splitters==0.3.2
 langchainhub==0.1.21
-langsmith==0.1.139
+langsmith==0.7.31
 libdeeplake==0.0.147
 litellm==1.51.3
 lz4==4.3.3
